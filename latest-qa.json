@@ -1,9 +1,9 @@
 {
-  "build": 3,
-  "version": "1.1.1",
-  "url": "https://github.com/Kish533/onepoint-pos-releases/releases/download/qa-v1.1.1-3/OnePoint-TEST-1.1.1.apk",
-  "sha256": "a3d9dabec1e10fb6371139258a3009217e0c4850e9cfd4247fa63c2a93ad9175",
-  "size": 61594080,
-  "notes": "First version signed with the One Point release key; in-app updates",
-  "date": "24 Dec 2026 15:09"
+  "build": 4,
+  "version": "1.1.2",
+  "url": "https://github.com/Kish533/onepoint-pos-releases/releases/download/qa-v1.1.2-4/OnePoint-TEST-1.1.2.apk",
+  "sha256": "e58bebb8d62956cf844c0098e8f3170992319c528a5f6e3eaba65fd03f752fc3",
+  "size": 61594084,
+  "notes": "Test of the in-app update",
+  "date": "24 Dec 2026 15:10"
 }
