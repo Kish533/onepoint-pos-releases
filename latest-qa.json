@@ -1,9 +1,9 @@
 {
-  "build": 6,
-  "version": "1.1.4",
-  "url": "https://github.com/Kish533/onepoint-pos-releases/releases/download/qa-v1.1.4-6/OnePoint-TEST-1.1.4.apk",
-  "sha256": "d538f703703b6a443a67978c42a325fb690beca9ded59f789fed282d20b521e5",
+  "build": 8,
+  "version": "1.1.6",
+  "url": "https://github.com/Kish533/onepoint-pos-releases/releases/download/qa-v1.1.6-8/OnePoint-TEST-1.1.6.apk",
+  "sha256": "553e99f9b6b3f193f58cce42a007714497c1ac72cb98daf7b62a1e69983a5442",
   "size": 61594084,
-  "notes": "Clear message when an update is blocked or cancelled",
-  "date": "25 Dec 2026 00:21"
+  "notes": "Discount starts in % by default",
+  "date": "25 Dec 2026 11:43"
 }
