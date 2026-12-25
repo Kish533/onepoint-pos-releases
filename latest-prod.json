@@ -1,9 +1,9 @@
 {
-  "build": 5,
-  "version": "1.1.3",
-  "url": "https://github.com/Kish533/onepoint-pos-releases/releases/download/prod-v1.1.3-5/OnePoint-POS-1.1.3.apk",
-  "sha256": "22fcdcebf74623d840811478649e526aa0c6d625c15e5a093b8952e113367abc",
+  "build": 7,
+  "version": "1.1.5",
+  "url": "https://github.com/Kish533/onepoint-pos-releases/releases/download/prod-v1.1.5-7/OnePoint-POS-1.1.5.apk",
+  "sha256": "082ff840dea1ad92008b3745e41a9fbc963a49afbed43bbdcecf1540b7b5bc0a",
   "size": 61635616,
-  "notes": "First version signed with the One Point release key; in-app updates; discount in rupees or percent",
-  "date": "24 Dec 2026 15:17"
+  "notes": "Clear message when an update is blocked or cancelled",
+  "date": "25 Dec 2026 00:22"
 }
