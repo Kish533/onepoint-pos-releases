@@ -1,9 +1,9 @@
 {
-  "build": 9,
-  "version": "1.1.7",
-  "url": "https://github.com/Kish533/onepoint-pos-releases/releases/download/prod-v1.1.7-9/OnePoint-POS-1.1.7.apk",
-  "sha256": "970907a0a51746232673eb2fa0ff43f7d22370fde407fffa2a0995e5dfe52201",
-  "size": 61635616,
-  "notes": "Discount starts in % by default",
-  "date": "25 Dec 2026 12:10"
+  "build": 11,
+  "version": "1.1.9",
+  "url": "https://github.com/Kish533/onepoint-pos-releases/releases/download/prod-v1.1.9-11/OnePoint-POS-1.1.9.apk",
+  "sha256": "0b1086eaaa5d63f3fc78aed3dd8f3ea7bcafadccf3bcacada2e9ba9a640376bc",
+  "size": 61652000,
+  "notes": "Bill shows discount percent, e.g. Discount (10%)",
+  "date": "30 Dec 2026 00:14"
 }
